@@ -14,7 +14,7 @@ type Story = StoryObj<typeof Separator>
 export const Horizontal: Story = {
   render: (args) => (
     <div className="w-64 space-y-4 text-sm text-[var(--rt-muted-foreground)]">
-      <p>Raditail UI combines Radix primitives with Tailwind tokens.</p>
+      <p>Raditail combines Radix primitives with Tailwind tokens.</p>
       <Separator {...args} />
       <p>Use separators to organize menus, lists, or layouts.</p>
     </div>

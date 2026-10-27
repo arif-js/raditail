@@ -1,6 +1,6 @@
 # Styling & Customization Guide
 
-This guide covers how to customize Raditail UI components beyond the basic theming. Learn how to override styles, customize sizes, add custom variants, and more.
+This guide covers how to customize Raditail components beyond the basic theming. Learn how to override styles, customize sizes, add custom variants, and more.
 
 ## Table of Contents
 

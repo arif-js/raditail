@@ -1,5 +1,5 @@
 {
-  "name": "raditail-ui-monorepo",
+  "name": "raditail-monorepo",
   "private": true,
   "packageManager": "pnpm@9.12.1",
   "engines": {
@@ -23,11 +23,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/raditail/raditail-ui.git"
+    "url": "git+https://github.com/arif-js/raditail.git"
   },
-  "homepage": "https://raditail.dev",
+  "homepage": "https://raditail.arifcodes.com",
   "bugs": {
-    "url": "https://github.com/raditail/raditail-ui/issues"
+    "url": "https://github.com/arif-js/raditail/issues"
   },
   "devDependencies": {
     "@changesets/cli": "^2.27.8",

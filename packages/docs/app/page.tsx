@@ -9,7 +9,7 @@ import { UsageExamples } from './components/UsageExamples'
 const quickLinks = [
   {
     title: 'Install the library',
-    description: 'Add Raditail UI and peer dependencies in one command.',
+    description: 'Add Raditail and peer dependencies in one command.',
     href: '/getting-started' as Route,
     icon: ArrowRightIcon,
   },
@@ -35,7 +35,7 @@ export default function HomePage() {
           Radix UI primitives · Tailwind theming · Type-safe variants
         </span>
         <h1 className="text-4xl font-bold tracking-tight text-[--rt-foreground] sm:text-5xl">
-          Raditail UI brings design tokens and accessibility together.
+          Raditail brings design tokens and accessibility together.
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-[--rt-muted-foreground]">
           Ship production-ready interfaces faster with composable Radix
@@ -47,7 +47,7 @@ export default function HomePage() {
           </Button>
           <Button size="lg" variant="outline" asChild>
             <a
-              href="https://storybook.raditail.dev"
+              href="https://raditail.onrender.com"
               target="_blank"
               rel="noreferrer"
             >

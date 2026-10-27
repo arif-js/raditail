@@ -13,14 +13,14 @@ const GETTING_STARTED = '/getting-started' as Route
 const THEMING = '/theming' as Route
 
 export const metadata: Metadata = {
-  title: 'Raditail UI – Accessible React component library',
+  title: 'Raditail – Accessible React component library',
   description:
-    'Raditail UI is a Radix UI + Tailwind CSS component library with theming, Storybook, and example usage.',
+    'Raditail is a Radix UI + Tailwind CSS component library with theming, Storybook, and example usage.',
   openGraph: {
-    title: 'Raditail UI',
+    title: 'Raditail',
     description: 'Composable Radix UI components styled with Tailwind CSS.',
-    url: 'https://raditail.dev',
-    siteName: 'Raditail UI',
+    url: 'https://raditail.arifcodes.com',
+    siteName: 'Raditail',
   },
 }
 
@@ -39,7 +39,7 @@ export default function RootLayout({
                 href="/"
                 className="text-lg font-semibold text-[--rt-foreground]"
               >
-                Raditail UI
+                Raditail
               </Link>
               <nav className="flex items-center gap-4 text-sm text-[--rt-muted-foreground]">
                 <Link href="/" className="hover:text-[--rt-foreground]">
@@ -59,7 +59,7 @@ export default function RootLayout({
             </header>
             <main className="flex-1 py-8">{children}</main>
             <footer className="border-t border-[--rt-border-color] pt-4 text-sm text-[--rt-muted-foreground]">
-              Built with ❤️ using Raditail UI.
+              Built with ❤️ using Raditail.
             </footer>
           </div>
         </ThemeProvider>

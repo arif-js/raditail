@@ -1,6 +1,6 @@
-# Contributing to Raditail UI
+# Contributing to Raditail
 
-Thanks for your interest in improving Raditail UI! ✨  
+Thanks for your interest in improving Raditail! ✨
 Whether you spotted a typo, discovered a bug, or want to add a brand‑new component, contributions are welcome.
 
 ## Prerequisites
@@ -12,8 +12,8 @@ Whether you spotted a typo, discovered a bug, or want to add a brand‑new compo
 ## Getting Started
 
 ```bash
-git clone https://github.com/arif-js/Raditail-UI.git
-cd Raditail-UI
+git clone https://github.com/arif-js/raditail.git
+cd raditail
 pnpm install
 ```
 
