@@ -51,7 +51,7 @@ export const Default: Story = {
     <div className="w-[500px]">
       <Accordion {...args}>
         <AccordionItem value="item-1">
-          <AccordionTrigger>What is Raditail UI?</AccordionTrigger>
+          <AccordionTrigger>What is Raditail?</AccordionTrigger>
           <AccordionContent>
             Accessible Radix UI primitives styled with Tailwind CSS tokens.
           </AccordionContent>
@@ -83,7 +83,7 @@ export const Multiple: Story = {
     <div className="w-[500px]">
       <Accordion {...args}>
         <AccordionItem value="item-1">
-          <AccordionTrigger>What is Raditail UI?</AccordionTrigger>
+          <AccordionTrigger>What is Raditail?</AccordionTrigger>
           <AccordionContent>
             Accessible Radix UI primitives styled with Tailwind CSS tokens.
           </AccordionContent>
@@ -112,15 +112,15 @@ export const WithLongContent: Story = {
       <Accordion {...args}>
         <AccordionItem value="item-1">
           <AccordionTrigger>
-            What is Raditail UI and how does it work?
+            What is Raditail and how does it work?
           </AccordionTrigger>
           <AccordionContent>
-            Raditail UI is a comprehensive design system that provides
-            accessible Radix UI primitives styled with Tailwind CSS tokens. It
-            offers a wide range of customizable components that follow best
-            practices for accessibility and user experience. The library is
-            built with TypeScript for type safety and includes extensive
-            documentation and examples.
+            Raditail is a comprehensive design system that provides accessible
+            Radix UI primitives styled with Tailwind CSS tokens. It offers a
+            wide range of customizable components that follow best practices for
+            accessibility and user experience. The library is built with
+            TypeScript for type safety and includes extensive documentation and
+            examples.
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="item-2">

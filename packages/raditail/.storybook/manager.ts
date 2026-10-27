@@ -5,8 +5,8 @@ const theme = create({
   base: 'light',
 
   // Brand info
-  brandTitle: 'Raditail UI',
-  brandUrl: 'https://github.com/arif-js/Raditail-UI',
+  brandTitle: 'Raditail',
+  brandUrl: 'https://github.com/arif-js/raditail',
   brandTarget: '_blank',
 
   // Typography

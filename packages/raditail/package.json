@@ -360,12 +360,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/arif-js/Raditail-UI.git",
+    "url": "git+https://github.com/arif-js/raditail.git",
     "directory": "packages/raditail"
   },
-  "homepage": "https://github.com/arif-js/Raditail-UI#readme",
+  "homepage": "https://github.com/arif-js/raditail#readme",
   "bugs": {
-    "url": "https://github.com/arif-js/Raditail-UI/issues"
+    "url": "https://github.com/arif-js/raditail/issues"
   },
   "sideEffects": [
     "**/*.css"

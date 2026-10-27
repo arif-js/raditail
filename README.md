@@ -1,4 +1,4 @@
-# Raditail UI
+# Raditail
 
 <div align="center">
 
@@ -6,16 +6,17 @@ A beautiful, accessible React component library built on Radix UI primitives and
 
 [![NPM Version](https://img.shields.io/npm/v/raditail.svg)](https://www.npmjs.com/package/raditail)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/arif-js/Raditail-UI.svg)](https://github.com/arif-js/Raditail-UI)
+[![GitHub Stars](https://img.shields.io/github/stars/arif-js/raditail.svg)](https://github.com/arif-js/raditail)
 
-[![View Storybook](https://img.shields.io/badge/Storybook-Live-blue)](https://raditail-ui.arifcodes.com)
+[![View Storybook](https://img.shields.io/badge/Storybook-Live-blue)](https://raditail.onrender.com)
 [![Documentation](https://img.shields.io/badge/Docs-Package%20Guide-success)](./packages/raditail/README.md)
-[![Report Issue](https://img.shields.io/badge/GitHub-Issue%20Tracker-red)](https://github.com/arif-js/Raditail-UI/issues)
+[![Report Issue](https://img.shields.io/badge/GitHub-Issue%20Tracker-red)](https://github.com/arif-js/raditail/issues)
 
 </div>
 
 ## Starter
-- Demo: https://raditail-starter.arifcodes.com 
+
+- Demo: https://raditail-starter.arifcodes.com
 - Repo: https://github.com/arif-js/raditail-starter
 
 ---
@@ -145,7 +146,7 @@ Or use `data-theme="dark"` attribute:
 
 Visit our hosted Storybook to explore every component with live controls:
 
-**[Play with the components →](https://raditail-ui.arifcodes.com)**
+**[Play with the components →](https://raditail.onrender.com)**
 
 ## Monorepo Structure
 
@@ -165,8 +166,8 @@ This repository is a monorepo that contains:
 
 ```bash
 # Clone the repository
-git clone https://github.com/arif-js/Raditail-UI.git
-cd Raditail-UI
+git clone https://github.com/arif-js/raditail.git
+cd raditail
 
 # Install dependencies
 pnpm install
@@ -214,10 +215,10 @@ The short version:
 ## Reporting Issues
 
 All bugs and feature requests are tracked on the
-**[GitHub issue tracker](https://github.com/arif-js/Raditail-UI/issues)**.
+**[GitHub issue tracker](https://github.com/arif-js/raditail/issues)**.
 
 Before opening one, please
-[search existing issues](https://github.com/arif-js/Raditail-UI/issues?q=is%3Aissue) — it may
+[search existing issues](https://github.com/arif-js/raditail/issues?q=is%3Aissue) — it may
 already be reported or fixed on `main`.
 
 ### Bug reports
@@ -233,7 +234,7 @@ A good report is one someone else can reproduce. Please include:
 - **A minimal reproduction** — a short code snippet, a StackBlitz, or a small repo. The smaller it
   is, the faster it gets fixed.
 
-[**→ Open a bug report**](https://github.com/arif-js/Raditail-UI/issues/new)
+[**→ Open a bug report**](https://github.com/arif-js/raditail/issues/new)
 
 ### Feature requests
 
@@ -241,13 +242,13 @@ Describe the **problem you're trying to solve** before the solution you have in 
 whether you'd be willing to implement it. Requests to wrap an existing Radix primitive are
 especially welcome; please link the primitive's docs.
 
-[**→ Request a feature**](https://github.com/arif-js/Raditail-UI/issues/new)
+[**→ Request a feature**](https://github.com/arif-js/raditail/issues/new)
 
 ### Questions and support
 
 For "how do I…" questions, these are usually faster than waiting on an issue:
 
-- The **[live Storybook](https://raditail-ui.arifcodes.com)** — working examples and live
+- The **[live Storybook](https://raditail.onrender.com)** — working examples and live
   controls for every component.
 - The **[package guide](./packages/raditail/README.md)** — installation, theming, and the export
   map.

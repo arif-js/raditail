@@ -76,7 +76,7 @@ function Example() {
         <Button>Launch Dialog</Button>
       </DialogTrigger>
       <DialogContent>
-        <p>Raditail UI using Radix primitives + Tailwind styling.</p>
+        <p>Raditail using Radix primitives + Tailwind styling.</p>
       </DialogContent>
     </Dialog>
   )

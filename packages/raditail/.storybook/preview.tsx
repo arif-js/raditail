@@ -47,7 +47,7 @@ const preview: Preview = {
   globalTypes: {
     theme: {
       name: 'Theme',
-      description: 'Global theme for Raditail UI',
+      description: 'Global theme for Raditail',
       defaultValue: 'light',
       toolbar: {
         icon: 'circlehollow',

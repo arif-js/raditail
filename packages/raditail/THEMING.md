@@ -1,6 +1,6 @@
-# Theming Raditail UI
+# Theming Raditail
 
-Raditail UI uses CSS custom properties (variables) for easy theming. You can customize colors by overriding CSS variables in your app.
+Raditail uses CSS custom properties (variables) for easy theming. You can customize colors by overriding CSS variables in your app.
 
 ## Quick Start: Changing the Primary Color
 

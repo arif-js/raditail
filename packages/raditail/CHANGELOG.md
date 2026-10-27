@@ -99,12 +99,12 @@
   - Added `publint` and `@arethetypeswrong/cli` to CI, plus a pack-and-consume smoke test.
 
   Docs:
-  - New [COMPOSITION.md](https://github.com/arif-js/Raditail-UI/blob/main/packages/raditail/COMPOSITION.md)
+  - New [COMPOSITION.md](https://github.com/arif-js/raditail/blob/main/packages/raditail/COMPOSITION.md)
     documents the rules that were only discoverable by reading the built output: content components
     render their own portal and overlay, `DropdownMenu` children are a sibling of the trigger, colours
     are namespaced `rt-*`, `Accordion` defaults to `type="single"`, and `DialogContent` has no close
     button by default.
-  - [THEMING.md](https://github.com/arif-js/Raditail-UI/blob/main/packages/raditail/THEMING.md)
+  - [THEMING.md](https://github.com/arif-js/raditail/blob/main/packages/raditail/THEMING.md)
     documents the two layers of CSS variables as the intended design.
   - Generated API reference (`docs/api`), built from the source JSDoc and published in the tarball.
 
