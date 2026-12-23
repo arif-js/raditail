@@ -2,7 +2,7 @@
 
 > Working state for agents. Read at the start of every session, update before you finish (session protocol: `../../../../../AGENTS.md`). Lifecycle and deployment facts (track, live URL, host, published version) live in `../../../../STATUS.md`, row **raditail**. Durable rules live in `AGENTS.md`.
 
-_Last updated: 2026-12-13 by Claude (Cowork)_
+_Last updated: 2026-12-23 by Claude (Claude Code)_
 
 ## Snapshot
 
@@ -34,6 +34,12 @@ _Last updated: 2026-12-13 by Claude (Cowork)_
 - `git status` shows an untracked `.claude/` folder. Decide whether to commit or gitignore it.
 
 ## Session log
+
+### 2026-12-23 · Claude (Claude Code) · Dependabot config
+
+- Changed: added `.github/dependabot.yml` (weekly npm, monthly GitHub Actions, minor and patch updates grouped).
+- Verified: YAML parses; no code changed. Dependabot starts once this is on the default branch.
+- Follow ups: none.
 
 ### 2026-12-13 · Claude (Cowork) · Agent setup
 
