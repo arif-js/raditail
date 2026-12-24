@@ -8,7 +8,7 @@ This is the single source of agent instructions for every tool. `CLAUDE.md` and 
 
 ## 1. What this is
 
-Raditail is an accessible React component library built on Radix UI primitives and Tailwind CSS. npm `raditail` (MIT). Storybook live at https://raditail.arifcodes.com. Companion starter app lives next door in `../raditail-starter`. Stage: Live (0.3.0). pnpm workspace with `packages/raditail` (the library) and `packages/docs` (Next.js docs site).
+Raditail is an accessible React component library built on Radix UI primitives and Tailwind CSS. npm `raditail` (MIT). Storybook live at https://raditail.arifcodes.com. Companion starter app lives next door in `../raditail-starter`. Stage: Live (0.3.1). pnpm workspace with `packages/raditail` (the library) and `packages/docs` (Next.js docs site).
 
 ## 2. Source of truth docs
 
