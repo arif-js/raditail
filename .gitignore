@@ -13,3 +13,6 @@ coverage
 # Personal, machine-local notes (publishing runbook, scratch files)
 *.local.md
 .agentsensor/
+
+# Private maintainer notes, never committed
+/STATUS.md
