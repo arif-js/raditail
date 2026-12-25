@@ -49,5 +49,10 @@
     "*.{ts,tsx,js,jsx,cjs,mjs,json,css,md,mdx}": [
       "prettier --write"
     ]
+  },
+  "pnpm": {
+    "overrides": {
+      "next>postcss": "^8.5.18"
+    }
   }
 }

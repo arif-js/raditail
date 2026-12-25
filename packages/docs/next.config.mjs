@@ -5,9 +5,7 @@ const withMDX = createMDX({
 })
 
 const config = {
-  experimental: {
-    typedRoutes: true,
-  },
+  typedRoutes: true,
   pageExtensions: ['ts', 'tsx', 'mdx'],
   transpilePackages: ['raditail'],
 }
